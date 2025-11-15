@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "857664136536",
+    "project_id": "escaperoom-bf775",
+    "storage_bucket": "escaperoom-bf775.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857664136536:android:06f2ad0a3ae774b7cfb12d",
+        "android_client_info": {
+          "package_name": "com.example.escape_room_simulator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVbr-1d4al2vvBXjlvSX2QDjRLM5PCffw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
